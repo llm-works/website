@@ -14,6 +14,14 @@
   --text-muted: #a1a1aa;
   --accent: #2874ed;
   --accent-dim: #2967e9;
+  --green: #00ff41;
+  /* Code: at least 4.5:1 on --bg, --bg-raised and --bg-subtle. */
+  --code-keyword: #c084fc;
+  --code-string: #86efac;
+  --code-comment: var(--green);
+  --code-name: #93c5fd;
+  --code-decorator: #fbbf24;
+  --code-builtin: #67e8f9;
   --mono: "SF Mono", "Cascadia Code", "Fira Code", "JetBrains Mono", Consolas, monospace;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --card-pad: 20px;
@@ -38,4 +46,10 @@ html.light-mode {
   --text-muted: #52525b;
   --accent: #2662e2;
   --accent-dim: #2258db;
+  --green: #076c2a;
+  --code-keyword: #6d28d9;
+  --code-string: #065f46;
+  --code-name: #1d4ed8;
+  --code-decorator: #92400e;
+  --code-builtin: #155e75;
 }
