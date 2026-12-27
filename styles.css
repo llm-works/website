@@ -13,7 +13,6 @@
 
 /* Brand tokens (colors, fonts, card spacing) live in partials/tokens.css; these are site-only. */
 :root {
-  --green: #00ff41;
   --red: #ef4444;
   --section-pad: 48px;
   --post-grid-cols: 3;
@@ -1177,21 +1176,13 @@ body.platform .package-interim {
   margin-top: 16px;
 }
 
-.code-example .c-keyword { color: #c084fc; }
-.code-example .c-import  { color: #c084fc; }
-.code-example .c-string  { color: #86efac; }
-.code-example .c-comment { color: var(--green); font-style: italic; }
-.code-example .c-name    { color: #93c5fd; }
-.code-example .c-deco    { color: #fbbf24; }
-.code-example .c-builtin { color: #67e8f9; }
-
-/* Light-mode syntax on --bg-subtle (#dcdce0): all pass WCAG AA (≥4.5:1). */
-html.light-mode .code-example .c-keyword,
-html.light-mode .code-example .c-import { color: #6d28d9; } /* 5.19:1 */
-html.light-mode .code-example .c-string { color: #065f46; } /* 5.62:1 */
-html.light-mode .code-example .c-name    { color: #1d4ed8; } /* 4.92:1 */
-html.light-mode .code-example .c-deco    { color: #92400e; } /* 5.19:1 */
-html.light-mode .code-example .c-builtin { color: #155e75; } /* 5.30:1 */
+.code-example .c-keyword { color: var(--code-keyword); }
+.code-example .c-import  { color: var(--code-keyword); }
+.code-example .c-string  { color: var(--code-string); }
+.code-example .c-comment { color: var(--code-comment); font-style: italic; }
+.code-example .c-name    { color: var(--code-name); }
+.code-example .c-deco    { color: var(--code-decorator); }
+.code-example .c-builtin { color: var(--code-builtin); }
 html.light-mode .code-example .c-comment { font-weight: 500; }
 
 /* --- About text + link list --- */
@@ -1304,7 +1295,6 @@ footer a:hover { color: var(--text); }
 
 /* --- Light mode (site-only tokens; the brand tokens are in partials/tokens.css) --- */
 html.light-mode {
-  --green: #076c2a;
   --red: #dc2626;
 }
 
